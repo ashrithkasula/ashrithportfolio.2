@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070914">
+  <meta name="description" content="Kasula Ashrith Goud — aspiring software developer building thoughtful digital experiences with web technologies and AI.">
+  <title>Kasula Ashrith Goud — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" id="progress"></div>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <a class="brand" href="#home" aria-label="Ashrith Goud home">
+      <span class="brand-mark">A<span>.</span></span>
+      <span class="brand-name">ASHRITH GOUD<small>DEVELOPER PORTFOLIO</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Stack</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a class="header-cta magnetic" href="#contact">Let's connect <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="availability reveal">
+          <span class="pulse-dot"></span>
+          <span>OPEN TO LEARNING & OPPORTUNITIES</span>
+        </div>
+
+        <p class="eyebrow reveal"><span class="eyebrow-line"></span> HELLO, I'M</p>
+        <h1 class="hero-title reveal">
+          Kasula<br>
+          <span class="gradient-name">Ashrith Goud<span class="title-period">.</span></span>
+        </h1>
+
+        <div class="role-line reveal">
+          <span class="role-prefix">I'M AN</span>
+          <span class="role-word" id="roleText">AI-FOCUSED DEVELOPER</span>
+          <span class="role-cursor" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-description reveal">
+          I’m a B.Tech student exploring the intersection of software engineering and AI.
+          I enjoy turning ideas into useful, thoughtful digital experiences — one project at a time.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="button button-primary magnetic" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-ghost magnetic" href="Resume.pdf" download>Download résumé <span>↓</span></a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <div><span class="meta-number">03<span>rd</span></span><span class="meta-label">B.Tech year</span></div>
+          <div><span class="meta-number">AI<span>+</span></span><span class="meta-label">Engineering focus</span></div>
+          <div><span class="meta-number">∞</span><span class="meta-label">Curiosity to build</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" id="heroVisual" aria-label="Abstract interactive developer illustration">
+        <div class="visual-grid"></div>
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="visual-orbit orbit-three"></div>
+        <div class="orbit-node node-one"></div>
+        <div class="orbit-node node-two"></div>
+        <div class="orbit-node node-three"></div>
+
+        <div class="code-window">
+          <div class="window-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>ashrith.dev / profile.js</span>
+            <span class="window-lock">⌘</span>
+          </div>
+          <div class="code-content">
+            <div><span class="code-muted">01</span> <span class="code-purple">const</span> <span class="code-blue">developer</span> = {</div>
+            <div class="code-indent"><span class="code-pink">name</span>: <span class="code-green">'Ashrith Goud'</span>,</div>
+            <div class="code-indent"><span class="code-pink">focus</span>: <span class="code-green">'AI + Software'</span>,</div>
+            <div class="code-indent"><span class="code-pink">mindset</span>: <span class="code-green">'Always building'</span>,</div>
+            <div class="code-indent"><span class="code-pink">status</span>: <span class="code-green">'Learning'</span></div>
+            <div>};</div>
+            <div class="code-spacer"></div>
+            <div><span class="code-muted">08</span> <span class="code-purple">while</span> (<span class="code-blue">curiosity</span>) {</div>
+            <div class="code-indent"><span class="code-blue">build</span>(); <span class="code-blue">learn</span>();</div>
+            <div> }</div>
+            <div class="code-caret"></div>
+          </div>
+        </div>
+
+        <div class="float-chip chip-ai"><span class="chip-icon">✳</span> AI / LLMs</div>
+        <div class="float-chip chip-java"><span class="chip-icon">⌘</span> Java + Spring</div>
+        <div class="float-chip chip-build"><span class="chip-icon">↗</span> BUILDING IDEAS</div>
+        <div class="visual-caption"><span class="caption-line"></span> THINK · BUILD · ITERATE</div>
+      </div>
+
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro-strip section-shell reveal" id="about">
+      <div class="strip-index">01 / ABOUT</div>
+      <p>
+        <span class="strip-highlight">Curious by nature.</span>
+        Learning by building. My goal is to grow into an engineer who can connect
+        <span class="text-accent">strong software foundations</span> with practical AI-powered products.
+      </p>
+      <div class="strip-symbol">✳</div>
+    </section>
+
+    <section class="section-shell section-block" id="skills">
+      <div class="section-top reveal">
+        <div><span class="section-kicker">02 / THE TOOLKIT</span><h2>Things I'm <span class="gradient-text">working with.</span></h2></div>
+        <p class="section-intro">A growing toolkit. These labels reflect my current learning stage, not expert-level claims.</p>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-feature reveal">
+          <div class="feature-orb"><span>✳</span></div>
+          <span class="feature-label">MY CURRENT DIRECTION</span>
+          <h3>Software<br>meets <em>intelligence.</em></h3>
+          <p>Building a strong foundation in programming, web development, backend systems and AI applications.</p>
+          <div class="feature-bottom"><span>LEARN WITH INTENT</span><span>✦</span></div>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal" data-skill="01"><span class="skill-symbol java-symbol">J</span><div><h3>Java</h3><p>Core fundamentals</p></div><span class="skill-state">PRACTISING</span></article>
+          <article class="skill-card reveal" data-skill="02"><span class="skill-symbol html-symbol">5</span><div><h3>HTML</h3><p>Semantic structure</p></div><span class="skill-state">PRACTISING</span></article>
+          <article class="skill-card reveal" data-skill="03"><span class="skill-symbol css-symbol">3</span><div><h3>CSS</h3><p>Layouts & styling</p></div><span class="skill-state">PRACTISING</span></article>
+          <article class="skill-card reveal" data-skill="04"><span class="skill-symbol js-symbol">JS</span><div><h3>JavaScript</h3><p>Web interactivity</p></div><span class="skill-state state-learning">LEARNING</span></article>
+          <article class="skill-card reveal" data-skill="05"><span class="skill-symbol react-symbol">⚛</span><div><h3>React</h3><p>Frontend framework</p></div><span class="skill-state state-learning">LEARNING</span></article>
+          <article class="skill-card reveal" data-skill="06"><span class="skill-symbol spring-symbol">S</span><div><h3>Spring Boot</h3><p>Java backend</p></div><span class="skill-state state-exploring">EXPLORING</span></article>
+          <article class="skill-card reveal" data-skill="07"><span class="skill-symbol sql-symbol">▤</span><div><h3>MySQL</h3><p>Relational database</p></div><span class="skill-state state-exploring">EXPLORING</span></article>
+          <article class="skill-card reveal" data-skill="08"><span class="skill-symbol git-symbol">⌘</span><div><h3>Git & GitHub</h3><p>Version control</p></div><span class="skill-state state-learning">LEARNING</span></article>
+          <article class="skill-card reveal" data-skill="09"><span class="skill-symbol ai-symbol">✳</span><div><h3>AI / LLMs</h3><p>AI applications</p></div><span class="skill-state state-exploring">EXPLORING</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block projects-section" id="projects">
+      <div class="section-top reveal">
+        <div><span class="section-kicker">03 / SELECTED WORK</span><h2>Ideas into <span class="gradient-text">experiences.</span></h2></div>
+        <p class="section-intro">A snapshot of projects and concepts from my journey. More experiments are on the way.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-tilt>
+          <div class="project-art art-retina">
+            <div class="art-topline"><span>PROJECT_001</span><span>AI / VISION</span></div>
+            <div class="retina-rings"><i></i><i></i><i></i><b>R</b></div>
+            <div class="art-bottomline"><span>EXPLAINABLE AI</span><span>✳</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-heading"><div><span class="project-number">01 — AI PROJECT</span><h3>RetinaAI</h3></div><span class="project-arrow">↗</span></div>
+            <p>An AI-assisted concept for diabetic-retinopathy screening, with a focus on explainable results and accessible interfaces.</p>
+            <div class="project-tech"><span>Python</span><span>Streamlit</span><span>CNN</span></div>
+            <div class="project-links"><a href="https://retinaai-sih2026.streamlit.app/?embed=true&embed_options=hide_toolbar&embed_options=hide_footer" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a><a href="https://github.com/ashrithkasula" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="project-art art-canteen">
+            <div class="art-topline"><span>PROJECT_002</span><span>FULL STACK</span></div>
+            <div class="canteen-ui"><div class="canteen-ui-head"><span>campus<span class="ui-dot">.</span></span><i>☰</i></div><div class="canteen-ui-body"><b>Good food.<br><em>Zero queues.</em></b><div class="food-circles"><i>◉</i><i>◉</i><i>◉</i></div></div><div class="canteen-ui-foot"><span>MENU</span><span>ORDER →</span></div></div>
+            <div class="art-bottomline"><span>ORDER · TRACK · ENJOY</span><span>✳</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-heading"><div><span class="project-number">02 — APPLICATION CONCEPT</span><h3>Campus Canteen</h3></div><span class="project-arrow">↗</span></div>
+            <p>A student ordering experience with digital menus, order tracking and a separate owner-management workflow.</p>
+            <div class="project-tech"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
+            <div class="project-links"><span class="project-status">IN DEVELOPMENT</span><a href="https://github.com/ashrithkasula" target="_blank" rel="noopener noreferrer">GitHub profile <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="project-art art-medi">
+            <div class="art-topline"><span>PROJECT_003</span><span>WEB3 / TRUST</span></div>
+            <div class="medi-symbol"><div class="medi-hex">⬡</div><span class="medi-scan"></span><b>VERIFY<br>AUTHENTICITY</b></div>
+            <div class="art-bottomline"><span>SCAN · VERIFY · TRUST</span><span>✳</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-heading"><div><span class="project-number">03 — PROJECT IDEA</span><h3>MediChain</h3></div><span class="project-arrow">↗</span></div>
+            <p>A medicine-verification concept exploring QR codes and tamper-evident records to help users check product authenticity.</p>
+            <div class="project-tech"><span>QR Code</span><span>Blockchain</span><span>Web</span></div>
+            <div class="project-links"><span class="project-status">CONCEPT STAGE</span><a href="https://github.com/ashrithkasula" target="_blank" rel="noopener noreferrer">GitHub profile <span>↗</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell">
+      <div class="closing-card reveal">
+        <div class="closing-grid"></div>
+        <span class="section-kicker">04 / THE MINDSET</span>
+        <div class="closing-quote">“Don't just learn<br>the tools. <span>Build with them.</span>”</div>
+        <div class="closing-bottom"><span>STAY CURIOUS. KEEP SHIPPING.</span><span>ASHRITH GOUD — 2026</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-copy reveal">
+        <span class="section-kicker">05 / SAY HELLO</span>
+        <h2>Have something<br>in <span class="gradient-text">mind?</span></h2>
+        <p>I'm open to meaningful conversations, learning opportunities and collaborations. Let's connect.</p>
+        <a class="button button-primary magnetic" href="mailto:ashrithkasula29@gmail.com">Start a conversation <span>↗</span></a>
+      </div>
+      <div class="contact-side reveal">
+        <div class="contact-email-label">EMAIL</div>
+        <a class="contact-email" href="mailto:ashrithkasula29@gmail.com">ashrithkasula29<br>@gmail.com <span>↗</span></a>
+        <div class="social-list">
+          <a href="https://www.linkedin.com/in/kasula-ashrith-8a4a29341/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/ashrithkasula" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          <a href="https://www.instagram.com/ashrithgoud/" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a>
+          <a href="https://x.com/Icon_bhAAi" target="_blank" rel="noopener noreferrer">X / Twitter <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <a class="footer-brand" href="#home">A<span>.</span></a>
+    <p>Designed with curiosity. Built with intention.</p>
+    <span>© <span id="year"></span> ASHRITH GOUD</span>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+</body>
+</html>
